@@ -1,47 +1,173 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>ID CARD</title>
-    </head>
-    <body>
-        <table align="center" cellpadding="2" cellspacing="0" border="1">
-            <tr align="center">
-                <th>
-                    <section style="background-color:brown">
-                        <img  height="65" align="left" src="ABES.jpg">
-                        <h2 align="center" style="color:white">ABES Engineering College</h2>
-                        <h5 align="left" style="color:white">(Autonomous College)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(College Code-032)
-                        </h5>
-                    </section>
-                    <h6 align="center">
-                    19th KM Stone, NH-09, Ghaziabad-201009, UP, India.<br>
-                    Ph.:0120-7135112, 9999889341,Fax:0120-7135115,Email: info@abes.ac.in, website:<br>www.abes.ac.in
-                    </h6>
-                    <p align="left" style="color:brown">
-                        &nbsp;&nbsp;Session<u>2026-27</u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Temporary I-Card&nbsp;
-                    <table align="left">
-                           <tr>
-                                <td>
-                                    Admission Number:<u style="text-decoration-style: dotted;"> 2026B01010695&nbsp;&nbsp;&nbsp;</u><br>
-                                    Name:<u style="text-decoration-style: dotted;"> JHANAK CHAUDHARY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u><br>
-                                    Father's Name:<u style="text-decoration-style: dotted;"> SARVENDRA SINGH</u><br>
-                                    Course:<u style="text-decoration-style: dotted;"> B.Tech CSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u><br>
-                                    Day Scholar/Hosteller<u style="text-decoration-style: dotted;"> D&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u><br>
-                                    Issuing Date*<u style="text-decoration-style: dotted;"> 06/08/2026&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>
-                                </td>
-                                <td>
-                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="IDphoto.jpeg" height="100">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td style="font-size: small;">Sign. of Verifying Authority</td>
-                            </tr>
-                            <tr>
-                                <td style="font-size:xx-small;">*Valid for max. 3 months form date of issuing</td>
-                            </tr>
-                    </table>
-                </th>            
-            </tr>
-        </table>
-    </body>
+<head>
+    <title>ID CARD</title>
+    <style>
+        .card {
+            width: 560px;
+            margin: 20px auto;
+            border: 1px solid gray;
+            font-family: Arial, sans-serif;
+            color: #444;
+            padding: 5px;
+        }
+
+        .header {
+            background: #653a30;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 8px 12px;
+            gap: 15px;
+        }
+
+        .header img {
+            width: 38px;
+            height: 38px;
+        }
+
+        .heading {
+            flex: 1;
+            text-align: center;
+        }
+
+        .heading h2 {
+            font-size: 25px;
+            margin: 0;
+        }
+
+        .sub {
+            display: flex;
+            justify-content: space-around;
+            font-size: 11px;
+            margin-top: 3px;
+        }
+
+        .address {
+            text-align: center;
+            font-size: 9px;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .session {
+            font-size: 15px;
+            font-weight: bold;
+            margin: 6px 8px;
+        }
+
+        .content {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 0 8px;
+        }
+
+        .details {
+            flex: 1;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .row {
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+            margin: 6px 0;
+        }
+
+        .value {
+            flex: 1;
+            border-bottom: 2px dotted #777;
+            font-family: "Times New Roman", serif;
+        }
+
+        .photo {
+            width: 105px;
+            margin-left: 12px;
+            text-align: center;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        .photo img {
+            width: 105px;
+            height: 115px;
+            object-fit: cover;
+        }
+
+        .sign {
+            margin-top: 12px;
+            font-size: 13px;
+        }
+
+        .note {
+            font-size: 9px;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <img src="abeslogo.jpg" alt="ABES">
+        <div class="heading">
+            <h2>ABES Engineering College</h2>
+            <div class="sub">
+                <span>(Autonomous College)</span>
+                <span>(College Code - 032)</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="address">
+        19th KM Stone, NH-09, Ghaziabad-201009, UP, India.<br>
+        Ph.: 0120-7135112, 9999889341, Fax: 0120-7135115,
+        Email: info@abes.ac.in, Website: www.abes.ac.in
+    </div>
+
+    <div class="session">Session <u>2026-27</u></div>
+
+    <div class="content">
+        <div class="details">
+            <div class="row">
+                Admission Number:
+                <span class="value">2026B01010807</span>
+            </div>
+            <div class="row">
+                Name:
+                <span class="value">JANHAVI SINGH</span>
+            </div>
+            <div class="row">
+                Father's Name:
+                <span class="value">SANDEEP K. SINGH</span>
+            </div>
+            <div class="row">
+                Course:
+                <span class="value">B.Tech CSE</span>
+            </div>
+            <div class="row">
+                Day Scholar/Hosteller:
+                <span class="value">H</span>
+            </div>
+            <div class="row">
+                Issuing Date*:
+                <span class="value">07/08/2026</span>
+            </div>
+
+            <div class="sign">Sign. of Verifying Authority</div>
+            <div class="note">
+                *Valid for max. 3 months from date of issuing
+            </div>
+        </div>
+
+        <div class="photo">
+            <img src="ID.jpeg" alt="Student photo">
+            <div>Authorised Signatory</div>
+        </div>
+    </div>
+</div>
+
+</body>
 </html>
